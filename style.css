@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px 20px 20px 40px; /* mais espaço à esquerda */
+    background-color: #222;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: white;
+    /* opcional: sombra para destacar */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+
+.lista-filmes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.filme {
+    width: 200px; /* mesma largura fixa */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.filme h3 {
+    margin-top: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Ajuste para imagens do mesmo tamanho */
+.filme img {
+    width: 100%;
+    height: 300px; /* altura fixa */
+    object-fit: cover; /* garante que ocupe toda a área */
+    border-radius: 10px;
+    background-color: #222;
+    transition: transform 0.3s;
+}
+
+.filme:hover img {
+    transform: scale(1.05);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Responsivo */
+@media (max-width: 850px) {
+    .filme img {
+        height: 250px;
+    }
+    #trailerFrame {
+        width: 90vw;
+        height: 50vw;
+    }
+}
+
+@media (max-width: 500px) {
+    .filme {
+        width: 45%;
+    }
+    .filme img {
+        height: 180px;
+    }
+}

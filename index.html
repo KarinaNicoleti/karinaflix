@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KarinaFlix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎬 KarinaFlix</h1>
+    </header>
+
+    <main>
+        <section class="filmes">
+            <h2>Meus Filmes Favoritos</h2>
+            <div class="lista-filmes">
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/Ujs1Ud7k49M">
+                    <img src="img/barbie.jpg" alt="Barbie">
+                    <h3>Barbie</h3>
+                </div>
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/7TavVZMewpY">
+                    <img src="img/rei-leao.jpg" alt="O Rei Leão">
+                    <h3>O Rei Leão</h3>
+                </div>
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/TbQm5doF_Uc">
+                    <img src="img/frozen.jpg" alt="Frozen">
+                    <h3>Frozen</h3>
+                </div>
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/bmXumtgwtak">
+                    <img src="img/encanto.jpg" alt="Encanto">
+                    <h3>Encanto</h3>
+                </div>
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/NVIpIMqeJVM">
+                    <img src="img/moana.jpg" alt="Moana">
+                    <h3>Moana</h3>
+                </div>
+
+                <div class="filme" data-trailer="https://www.youtube.com/embed/seMwpP0yeu4">
+                    <img src="img/divertida-mente.jpg" alt="Divertida Mente">
+                    <h3>Divertida Mente</h3>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal do trailer -->
+    <div id="trailerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <iframe id="trailerFrame" width="800" height="450" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
